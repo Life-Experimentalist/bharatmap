@@ -192,3 +192,7 @@ npm run verify:coverage          # fetches real CARTO tiles for zoom 1 to 10 and
 
 Code: [Apache-2.0](LICENSE). Border data: ODbL 1.0, see [DATA-LICENSE.md](DATA-LICENSE.md) and
 [NOTICE](NOTICE). Attribution for the data is added to the map's credits automatically.
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/bharatmap](https://vkrishna04.me/projects/bharatmap).
