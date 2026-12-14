@@ -11,7 +11,7 @@
 
 [![bharatmap: correct India borders on web maps](https://bharatmap.vkrishna04.me/og.png)](https://bharatmap.vkrishna04.me/)
 
-Site and live demo: https://bharatmap.vkrishna04.me/. Made by [VKrishna04](https://github.com/VKrishna04).
+Site and live demo: https://bharatmap.vkrishna04.me/. More projects: https://vkrishna04.me/projects. Made by [VKrishna04](https://github.com/VKrishna04).
 
 bharatmap makes a web map draw India's boundary the way the Survey of India does: Jammu and Kashmir,
 Ladakh (with Gilgit-Baltistan and Aksai Chin) and Arunachal Pradesh inside India, with no stray Line of
