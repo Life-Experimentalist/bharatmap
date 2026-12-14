@@ -351,7 +351,8 @@ export function App() {
           <ul>
             <li><a href="https://github.com/Life-Experimentalist/bharatmap">GitHub</a></li>
             <li><a href="https://www.npmjs.com/package/bharatmap">npm</a></li>
-            <li><a href="https://vkrishna04.me">vkrishna04.me</a></li>
+            <li><a href="https://vkrishna04.me/">Built by VKrishna04</a></li>
+            <li><a href="https://vkrishna04.me/projects">More projects</a></li>
             <li><a href="/index.md">This page as Markdown</a></li>
             <li><a href="/llms-full.txt">llms-full.txt</a></li>
             <li><a href="/skill.md">skill.md</a></li>
